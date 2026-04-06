@@ -33,7 +33,6 @@ const Sidebar = ({ activeSection, onNavClick, onDownloadCV }) => {
             <div className="avatar-circle">
               {!imgError ? (
                 <img
-                  // src="https://randomuser.me/api/portraits/men/32.jpg"
                   src={profileImg}
                   alt={profileData.name}
                   className="avatar-img"

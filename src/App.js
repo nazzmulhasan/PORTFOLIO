@@ -5,6 +5,7 @@ import Projects from "./components/Projects";
 import Experience from "./components/Experience";
 import Skills from "./components/Skills";
 import { profileData } from "./data/data";
+import profileImg from "./images/profileImg.png"
 import "./styles/App.css";
 
 const navItems = [
@@ -59,7 +60,28 @@ const HamburgerMenu = ({ activePage, setActivePage, open, onClose }) => (
     <div className={`ham-drawer ${open ? "ham-drawer--open" : ""}`}>
       <div className="ham-header">
         <div className="ham-profile">
-          <div className="ham-avatar">NH</div>
+          {/* <div className="ham-avatar"> */}
+
+            <div className="avatar-wrapper">
+              <div className="avatar-ring">
+            <div className="avatar-circle">
+              
+                <img
+                  src={profileImg}
+                  alt={profileData.name}
+                  className="avatar-img"
+                  onError={() => setImgError(true)}
+                />
+             
+            </div>
+              </div>
+              <div className="avatar-status">
+                <span className="status-dot"></span>
+                  Available for work
+              </div>
+            </div>
+
+          {/* </div> */}
           <div>
             <div className="ham-name">{profileData.name}</div>
             <div className="ham-role">{profileData.title}</div>
